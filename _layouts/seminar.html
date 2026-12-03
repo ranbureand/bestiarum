@@ -15,7 +15,14 @@ layout: base
               {%- if page.dates %}
               {%- assign dates_start_month = page.dates.start | date: '%-m' | minus: 1 %}
               {%- assign dates_end_month = page.dates.end | date: '%-m' | minus: 1 %}
-              <div class="dates">{{ page.dates.start | date: '%-d' }} {{ site.data.snippets.months[page.language][dates_start_month] }} {{ page.dates.start | date: '%Y' }}–{{ page.dates.end | date: '%-d' }} {{ site.data.snippets.months[page.language][dates_end_month] }} {{ page.dates.end | date: '%Y' }}</div>
+              {%- assign dates_start_day = page.dates.start | date: '%Y-%m-%d' %}
+              {%- assign dates_end_day = page.dates.end | date: '%Y-%m-%d' %}
+              <div class="dates">
+                {{- page.dates.start | date: '%-d' }} {{ site.data.snippets.months[page.language][dates_start_month] }} {{ page.dates.start | date: '%Y' }}
+                {%- if page.dates.end and dates_end_day != dates_start_day -%}
+                  –{{ page.dates.end | date: '%-d' }} {{ site.data.snippets.months[page.language][dates_end_month] }} {{ page.dates.end | date: '%Y' }}
+                {%- endif -%}
+              </div>
               {%- endif %}
               {%- if page.hours %}
               <div class="hours">{{ page.hours }}</div>

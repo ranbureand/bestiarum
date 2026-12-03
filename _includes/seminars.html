@@ -15,10 +15,14 @@
                     {%- if seminar.dates %}
                     {%- assign dates_start_month = seminar.dates.start | date: '%-m' | minus: 1 %}
                     {%- assign dates_end_month = seminar.dates.end | date: '%-m' | minus: 1 %}
-                    <div class="dates">{{ seminar.dates.start | date: '%-d' }} {{ site.data.snippets.months[seminar.language][dates_start_month] }} {{ seminar.dates.start | date: '%Y' }}–{{ seminar.dates.end | date: '%-d' }} {{ site.data.snippets.months[seminar.language][dates_end_month] }} {{ seminar.dates.end | date: '%Y' }}</div>
-                    {%- endif %}
-                    {%- if seminar.status %}
-                    <div class="status-{{seminar.status}}">{{ site.data.snippets.status[seminar.status][seminar.language] }}</div>
+                    {%- assign dates_start_day = seminar.dates.start | date: '%Y-%m-%d' %}
+                    {%- assign dates_end_day = seminar.dates.end | date: '%Y-%m-%d' %}
+                    <div class="dates">
+                      {{- seminar.dates.start | date: '%-d' }} {{ site.data.snippets.months[seminar.language][dates_start_month] }} {{ seminar.dates.start | date: '%Y' }}
+                      {%- if seminar.dates.end and dates_end_day != dates_start_day -%}
+                        –{{ seminar.dates.end | date: '%-d' }} {{ site.data.snippets.months[seminar.language][dates_end_month] }} {{ seminar.dates.end | date: '%Y' }}
+                      {%- endif -%}
+                    </div>
                     {%- endif %}
                   </div>
                   {%- endif %}
