@@ -127,3 +127,5 @@ Dilek
 ---
 
 **Bu seminer için kayıtlarımız kapalıdır**.
+
+*Not: Bu etkinlik kültürel, mitolojik ve sembolik inceleme amaçlı bir eğitim semineridir; herhangi bir fal, kehanet, öngörü veya terapi/danışmanlık hizmeti içermez.*
