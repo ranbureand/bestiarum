@@ -16,10 +16,10 @@ duration: 2 saat
 
 preview: inanna_00.jpg
 
-form_link: 'https://forms.gle/QnsgRkko8bBieAsf9'
+form_link: ''
 form_button_name: 'Kayıt Formu'
 
-payment_link: 'https://checkout.revolut.com/pay/26878d96-5cfb-4e88-a63d-bd8ab797e9eb'
+payment_link: ''
 payment_button_name: 'Şimdi Öde'
 
 installment_payment_link: ''
@@ -28,7 +28,7 @@ installment_payment_button_name: 'Taksitli Öde'
 language: 'tr'
 language_reference: 'inanna'
 
-published: false
+published: true
 ---
 
 Merhabalar,
@@ -80,34 +80,6 @@ Seminer için herhangi bir ön bilgi gerekmemektedir.
 
 ---
 
-## Ücret
-
-**1.500 TL** (KDV dahil)
-
-Ödemelerinizi dilerseniz aşağıdaki linkten kredi kartı ya da banka kart ile, dilerseniz hesaba havale yaparak gerçekleştirebilirsiniz.
-
-## Nasıl kayıt olacaksınız?
-
-Kaydınızı oluşturmak için lütfen **önce kayıt formunu doldurun** ardından ödemenizi gerçekleştirin.
-
-<span class="form-button"><noscript>{{ site.data.snippets.form_button_placeholder[page.language] }}</noscript></span>
-
----
-
-Kayıt formunu doldurduktan sonra kesin kaydınız için ödeme yapmanızı rica ederim.
-
-Çıkan ekranda, üzerinde “Pay with card” yazan pembe yere tıklayın.
-
-<span class="payment-button"><noscript>{{ site.data.snippets.payment_button_placeholder[page.language] }}</noscript></span>
-
-Havale yoluyla ödemek için IBAN:  
-**TR65 0004 6000 5488 8000 2880 46**  
-**Dilek Dilaver Buran** / **Akbank**
-
-Ödemenizi yaptıktan sonra ekran görüntüsünü ya da dekontu bana iletmenizi rica ederim.
-
----
-
 Her türlü sorunuz için **<span class="phone"><noscript>{{ site.data.snippets.phone_placeholder[page.language] }}</noscript></span>** no’lu telefondan WhatsApp üzerinden ya da **<span class="email"><noscript>{{ site.data.snippets.email_placeholder[page.language] }}</noscript></span>** e-mail adresinden benimle iletişime geçebilirsiniz.
 
 Yılın en uzun gecesinde buluşmak dileğiyle,
@@ -117,5 +89,7 @@ Sevgiler,
 Dilek
 
 ---
+
+**Bu seminer için kayıtlarımız kapalıdır**.
 
 *Not: Bu etkinlik kültürel, mitolojik ve sembolik inceleme amaçlı bir eğitim semineridir; herhangi bir fal, kehanet, öngörü veya terapi/danışmanlık hizmeti içermez.*
