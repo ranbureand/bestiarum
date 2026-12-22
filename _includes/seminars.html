@@ -24,6 +24,9 @@
                       {%- endif -%}
                     </div>
                     {%- endif %}
+                    {%- if seminar.status %}
+                    <div class="status-{{seminar.status}}">{{ site.data.snippets.status[seminar.status][seminar.language] }}</div>
+                    {%- endif %}
                   </div>
                   {%- endif %}
                   {%- if seminar.introduction %}<div class="introduction">{{ seminar.introduction | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>{%- endif %}
