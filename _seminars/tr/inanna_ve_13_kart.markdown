@@ -6,7 +6,7 @@ subtitle: "En uzun gecede yeraltına iniş: Tanrıça, gölge ve dönüşüm üz
 description: 21 Aralık’ta İnanna’nın yeraltına inişi ve Tarot’un Ölüm kartı üzerine canlı online seminer
 date: 2026-12-02 00:00:00
 
-status: open
+status: closed
 introduction: Karanlığın zirve yaptığı 21 Aralık gecesinde bilinen en eski yeniden doğuş miti olan Sümer tanrıçası İnanna’nın yeraltına inişinin ve Tarot’un 13. arketipinin sembolik dilini birlikte inceliyoruz.
 dates:
   start: 2026-12-21
@@ -28,7 +28,7 @@ installment_payment_button_name: 'Taksitli Öde'
 language: 'tr'
 language_reference: 'inanna'
 
-published: true
+published: false
 ---
 
 Merhabalar,
